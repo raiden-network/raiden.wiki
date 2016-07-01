@@ -4,7 +4,7 @@
 * http://www.arcturnus.com/ethereum-lightning-network-and-beyond/
 
 
-## Raiden Network
+## Raiden Network (Python)
 * https://github.com/raiden-network/raiden/milestones
 * https://gitter.im/raiden-network/raiden
 * http://raiden.network/
@@ -12,11 +12,14 @@
 * https://consensys.slack.com/messages/topic-micropay-chnnel/
 * http://www.coindesk.com/ethereum-bitcoin-mainstream-microtransactions/
 
-## Lightning Network
-* https://github.com/ElementsProject/lightning
+## Lightning Network / Poon & Co (Go)
+* https://github.com/LightningNetwork/lnd (Joseph Poon, Tadge Dryja, Olaoluwa Osuntokun, )
 * https://lists.linuxfoundation.org/pipermail/lightning-dev/
 
-##Thunder Network
-* https://github.com/blockchain/thunder
+## Lightning Network / Blockstream (CPP)
+* https://github.com/ElementsProject/lightning (Rusty Russel, Blockstream)
+
+## Thunder Network (Java)
+* https://github.com/blockchain/thunder (Blockchain.info)
 
 
