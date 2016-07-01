@@ -30,3 +30,14 @@
 
 ### Hashplex (Python, inactive)
 * https://github.com/hashplex/Lightning
+
+## Other State-Channel Projects
+
+### Avocado
+* https://github.com/jtremback/avocado
+
+### Some prototype
+* https://github.com/AnnaIsAWang/LedgerLabsCoops2016
+
+### FlyingFox
+* https://github.com/BumblebeeBat/FlyingFox/blob/master/docs/channels.md
