@@ -19,14 +19,14 @@
 ### Poon & Co (Go)
 * https://github.com/LightningNetwork/lnd (Joseph Poon, Tadge Dryja, Olaoluwa Osuntokun, )
 
-## Blockstream / Elements (CPP)
+### Blockstream / Elements (CPP)
 * https://github.com/ElementsProject/lightning (Rusty Russel, Blockstream)
 
-## Blockchain.info / Thunder Network (Java)
+### Blockchain.info / Thunder Network (Java)
 * https://github.com/blockchain/thunder (Blockchain.info)
 
-## Eclaire (Scala)
+### Eclaire (Scala)
 * https://github.com/ACINQ/eclair
 
-## Hashplex (Python, inactive)
+### Hashplex (Python, inactive)
 * https://github.com/hashplex/Lightning
