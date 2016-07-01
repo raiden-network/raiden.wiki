@@ -12,7 +12,10 @@
 * https://consensys.slack.com/messages/topic-micropay-chnnel/
 * http://www.coindesk.com/ethereum-bitcoin-mainstream-microtransactions/
 
-## Lightning Network / Poon & Co (Go)
+## Lightning Network
+* http://lightning.network/
+
+### Poon & Co (Go)
 * https://github.com/LightningNetwork/lnd (Joseph Poon, Tadge Dryja, Olaoluwa Osuntokun, )
 * https://lists.linuxfoundation.org/pipermail/lightning-dev/
 
@@ -22,4 +25,8 @@
 ## Thunder Network (Java)
 * https://github.com/blockchain/thunder (Blockchain.info)
 
+## Eclaire (Scala)
+* https://github.com/ACINQ/eclair
 
+## Hashplex (Python, inactive)
+* https://github.com/hashplex/Lightning
