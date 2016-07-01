@@ -14,15 +14,15 @@
 
 ## Lightning Network
 * http://lightning.network/
+* https://lists.linuxfoundation.org/pipermail/lightning-dev/
 
 ### Poon & Co (Go)
 * https://github.com/LightningNetwork/lnd (Joseph Poon, Tadge Dryja, Olaoluwa Osuntokun, )
-* https://lists.linuxfoundation.org/pipermail/lightning-dev/
 
-## Lightning Network / Blockstream (CPP)
+## Blockstream / Elements (CPP)
 * https://github.com/ElementsProject/lightning (Rusty Russel, Blockstream)
 
-## Thunder Network (Java)
+## Blockchain.info / Thunder Network (Java)
 * https://github.com/blockchain/thunder (Blockchain.info)
 
 ## Eclaire (Scala)
