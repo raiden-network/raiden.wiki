@@ -33,6 +33,9 @@
 
 ## Other State-Channel Projects
 
+### Yours
+https://github.com/yoursnetwork/yours-channels/blob/master/docs/yours-lightning.md
+
 ### Avocado
 * https://github.com/jtremback/avocado
 
