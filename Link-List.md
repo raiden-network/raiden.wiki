@@ -1,5 +1,6 @@
 ## State Channels
 * http://www.jeffcoleman.ca/state-channels/
+* http://altheamesh.com/blog/universal-payment-channels/
 * https://gitter.im/ethereum/state-channels
 * http://www.arcturnus.com/ethereum-lightning-network-and-beyond/
 * https://en.bitcoin.it/wiki/Lightning_Network#Glossary
