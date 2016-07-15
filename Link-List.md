@@ -5,6 +5,7 @@
 * https://gitter.im/ethereum/state-channels
 * http://www.arcturnus.com/ethereum-lightning-network-and-beyond/
 * https://en.bitcoin.it/wiki/Lightning_Network#Glossary
+* http://www.ibtimes.co.uk/ethereums-vitalik-buterin-explains-how-state-channels-address-privacy-scalability-1566068
 
 
 ## Raiden Network (Python)
