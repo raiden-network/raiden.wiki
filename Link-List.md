@@ -1,12 +1,10 @@
 ## State Channels
 * http://www.jeffcoleman.ca/state-channels/
-* https://github.com/AnnaIsAWang/LedgerLabsCoops2016/tree/master/AbstractedStateChannel
 * http://altheamesh.com/blog/universal-payment-channels/
-* https://gitter.im/ethereum/state-channels
 * http://www.arcturnus.com/ethereum-lightning-network-and-beyond/
 * https://en.bitcoin.it/wiki/Lightning_Network#Glossary
 * http://www.ibtimes.co.uk/ethereums-vitalik-buterin-explains-how-state-channels-address-privacy-scalability-1566068
-
+* https://gitter.im/ethereum/state-channels
 
 ## Raiden Network (Python)
 * https://github.com/raiden-network/raiden/milestones
@@ -44,7 +42,7 @@ https://github.com/yoursnetwork/yours-channels/blob/master/docs/yours-lightning.
 ### Avocado
 * https://github.com/jtremback/avocado
 
-### Some prototype
+### Jeff Coleman
 * https://github.com/AnnaIsAWang/LedgerLabsCoops2016
 
 ### FlyingFox
