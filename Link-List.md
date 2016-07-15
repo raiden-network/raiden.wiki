@@ -5,6 +5,7 @@
 * https://gitter.im/ethereum/state-channels
 * http://www.arcturnus.com/ethereum-lightning-network-and-beyond/
 * https://en.bitcoin.it/wiki/Lightning_Network#Glossary
+* https://www.youtube.com/watch?v=h791zjvf3uQ&feature=youtu.be
 
 ## Raiden Network (Python)
 * https://github.com/raiden-network/raiden/milestones
