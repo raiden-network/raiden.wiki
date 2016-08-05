@@ -32,7 +32,7 @@ If you have any question please join our [gitter channel](https://gitter.im/raid
 
 ## Getting started with Raiden
 
-Even though the current milestone implements the core features of the system, it is still in it's infancy, i.e. not production ready. 
+Even though the current milestone implements the core features of the system, it is still in its infancy, i.e. not production ready. 
 Nonetheless, below we describe how to setup Raiden and facilitate transfers as a starting point for curious developers.
 
 #### System dependencies
