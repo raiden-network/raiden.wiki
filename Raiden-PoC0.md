@@ -160,7 +160,7 @@ When you're in the Raiden console to open a channel and make a transfer do the f
     asset.balance_of(bob)
     ```
 
-
+### Further Experiments 
 You've now performed your first Raiden transfer. Congratulations!
 Albeit a pretty boring direct transfer. Raiden really gets interesting when doing mediated transfers. This is possible with node channels in the system that forms a connected graph. An example of this could be if Alice had a channel with Bob, and Bob had a channel with Charlie. Both channels handle the same token. Alice could then create a transfer to Charlie without having an open channel to Charlie. This is possible since the transfer is mediated through Bob, which both, Alice and Charlie, have a channel with.
 
