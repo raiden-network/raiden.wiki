@@ -82,6 +82,7 @@ Note: there will be some other parameters set per default, such as:
 
 This will prompt for the private key corresponding to the account you are using on the test net. Provide it, and you are good to go [`[2]`](#2). 
 
+### The Raiden console
 
 When you're in the Raiden console to open a channel and make a transfer do the following steps:
 
