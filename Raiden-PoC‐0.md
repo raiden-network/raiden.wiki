@@ -178,7 +178,8 @@ At this point, there is no battle tested NAT-punching mechanism implemented. Tha
 
 However, there is an experimental UPnP NAT-port mapper. If you don't have access to your router and you are lucky, you can use these steps to request a NAT port mapping via UPnP and update the `discovery` manually, once you are in the Raiden console:
 
-```python
+```ipython
+!pip install miniupnpc
 from raiden.network import nat
 external_ip, external_port = nat.open_port(40001)  # the portnumber from `--listen_address`
 # if this doesn't throw an error:
