@@ -35,7 +35,7 @@ If you have any question please join our [gitter channel](https://gitter.im/raid
 Even though the current milestone implements the core features of the system, it is still in it's infancy, i.e. not production ready. 
 Nonetheless, below we describe how to setup Raiden and facilitate transfers as a starting point for curious developers.
 
-### System dependencies
+#### System dependencies
 
 You will need to have some system dependencies installed:
 
