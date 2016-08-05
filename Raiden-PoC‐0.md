@@ -6,6 +6,8 @@ Our team has just finished the [first proof of concept version](https://github.c
 
 The first transaction was sending tokens from a Raiden client in Copenhagen to one in Mumbai mediated by a node in Florianapolis. The opening, closing and settlement of channels took place on the Ethereum testnet, while the actual transfers happened off-chain. You can see the involved on-chain transactions here:
 
+![First raiden transaction animated](https://github.com/raiden-network/raiden/raw/master/docs/pics/raiden_tx_0.gif)
+
 - [Transaction creating the token](http://testnet.etherscan.io/tx/0x89075620b034f21b0ce4431e143093fae217627f06055912707066aaccff7b0b)
 
 - [Transaction opening and funding channel between the Copenhagen and Florianapolis nodes](http://testnet.etherscan.io/tx/0x72be1a1f903a0a31c0ab9841ff31ab0330c44681fde06548095d53446eaaa505)
