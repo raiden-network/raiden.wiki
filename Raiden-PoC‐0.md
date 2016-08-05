@@ -186,7 +186,7 @@ external_ip, external_port = nat.open_port(40001)  # the portnumber from `--list
 # if this doesn't throw an error:
 print external_ip, external_port  # see if this looks reasonable
 # now update the discovery contract:
-discovery.register(raiden.address.encode('hex'), host, port)
+discovery.register(raiden.address.encode('hex'), external_ip, external_port)
 ```
 
 Now ask your peer to `tools.ping(<your raiden address>)`.
