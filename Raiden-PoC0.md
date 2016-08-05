@@ -87,76 +87,76 @@ When you're in the Raiden console to open a channel and make a transfer do the f
 
 1. Add the token you want to transfer in the payment channel [`[3]`](#3)
 
-    ```
+    ```python
     token_address = 'address of the token you want to add without leading 0x'
     ```
 
     or if you want to create your own token
 
-    ```
+    ```python
     token_address = tools.create_token(initial_alloc=1000, name="mytoken", symbol="MT", decimals=2)
     ```
 
 2. Specify the address of the node you want to interact with. This could be a second local node of your own or a fellow Ethereum enthusiast. Let's assume for the sake of simplicity that your channel partner is called Bob (if you're short of a partner to play around with, you can ask for peers in [our gitter channel](https://gitter.im/raiden-network/raiden)!)
 
-    ```
+    ```python
     bob = 'address of partner without leading 0x'
     ```
 
 3. Open a channel with Bob (your account must have at least the `amount` as balance of the transferred token)
 
-    ```
+    ```python
     tools.open_channel_with_funding(token_address, bob, amount)
     ```
 
 4. (optional) Bob can deposit to the channel. He must have some tokens in order to deposit. Alice represents your address.
 
-    ```
+    ```python
     raiden.api.deposit(token_address, alice, amount)
     ```
 
 5. Make a transfer(s). Feel free to make as many as you want and in both directions.
 
     Alice -> Bob
-    ```
+    ```python
     raiden.api.transfer(token_address, 73, bob)
     ```
 
-    ```
+    ```python
     raiden.api.transfer(token_address, 42, bob)
     ```
 
     optional:
     Bob -> Alice
-    ```
+    ```python
     raiden.api.transfer(token_address, 50, alice)
     ```
 
 6. Check the state of the channel. This will give you a nice overview of the channel, where you can see funding, balances etc.
 
-    ```
+    ```python
     tools.channel_stats_for(token_address, bob, pretty=True)
     ```
 
 7. Once you're satisfied with the amount of transfers you've carried out, you can close the channel
 
-    ```
+    ```python
     raiden.api.close(token_address, bob)
     ```
 
 8. In order for the channel to pay out, it must be settled. This can be done 10 blocks after the channel has been closed. This timeout exists so that nodes can provide more up to date transfers, if a partner node tries to cheat.
 
-    ```
+    ```python
     raiden.api.settle(token_address, bob)
     ```
 
 9. You will now see that your balance of the token has changed or check that Bob's balance changed. [`[3]`](#3)
 
-    ```
+    ```python
     asset.balance_of(raiden.address)
     ```
 
-    ```
+    ```python
     asset.balance_of(bob)
     ```
 
@@ -175,8 +175,8 @@ At this point, there is no NAT-punching mechanism implemented. That means, that 
 
 ##### [2]
 If you don't know how to retrieve your private key here's one way to do it:
-```
-$ ipython
+```python
+# ipython
 ...
 In [1]: import json
 
@@ -197,7 +197,7 @@ Out[6]: '0123........abcdef'  # your privatekey, paste this on the `raiden` prom
 ##### [3]
 There is the `tool` object in the `raiden` client, that helps you to mint a new token for yourself and your peers:
     `tools.create_token?` will show you the parameters for token creation. E.g.:
-```
+```python
 token_address = tools.create_token(initial_alloc=1000, name="mytoken", symbol="MT", decimals=2)
 asset = raiden.chain.asset(token_address.decode('hex'))
 asset.proxy.transfer(bob, 100)
