@@ -174,7 +174,20 @@ Feel free to play around, create more transfers etc. Be advised that this versio
 
 #### Fineprint
 ##### [0]
-At this point, there is no NAT-punching mechanism implemented. That means, that you need to [open up and forward a port](http://portforward.com/english/routers/port_forwarding/) for your raiden node manually. The forwarding should point to your `listen_address` which is your computers LAN-IP and the port 40001 per default.
+At this point, there is no battle tested NAT-punching mechanism implemented. That means, that you need to [open up and forward a port](http://portforward.com/english/routers/port_forwarding/) for your raiden node manually. The forwarding should point to your `listen_address` which is your computers LAN-IP and the port 40001 per default.
+
+However, there is an experimental UPnP NAT-port mapper. If you don't have access to your router and you are lucky, you can use these steps to request a NAT port mapping via UPnP and update the `discovery` manually, once you are in the Raiden console:
+
+```python
+from raiden.network import nat
+external_ip, external_port = nat.open_port(40001)  # the portnumber from `--listen_address`
+# if this doesn't throw an error:
+print external_ip, external_port  # see if this looks reasonable
+# now update the discovery contract:
+discovery.register(raiden.address.encode('hex'), host, port)
+```
+
+Now ask your peer to `tools.ping(<your raiden address>)`.
 
 ##### [1]
 `external_listen_address` should point to your public IP address and the external port you forwarded. A quick way to get your public IP-address is the command: 
