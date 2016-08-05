@@ -97,7 +97,7 @@ When you're in the Raiden console to open a channel and make a transfer do the f
     token_address = tools.create_token(initial_alloc=1000, name="mytoken", symbol="MT", decimals=2)
     ```
 
-2. Specify the address of the node you want to interact with. This could be a second local node of your own or a fellow Ethereum enthusiast. Let's assume for the sake of simplicity that your channel partner is called Bob (if you're short of a partner to play around with, you can ask for peers in [our gitter channel](https://gitter.im/raiden-network/raiden)!)
+2. Specify the address of the node you want to interact with. This could be a second local node of your own or a fellow Ethereum enthusiast. Let's assume for the sake of simplicity that you are Alice and your channel partner is called Bob (if you're short of a partner to play around with, you can ask for peers in [our gitter channel](https://gitter.im/raiden-network/raiden)!)
 
     ```python
     bob = 'address of partner without leading 0x'
