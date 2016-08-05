@@ -102,20 +102,26 @@ When you're in the Raiden console to open a channel and make a transfer do the f
     ```python
     bob = 'address of partner without leading 0x'
     ```
+3. Make sure, you and your peer are able to ping each other:
 
-3. Open a channel with Bob (your account must have at least the `amount` as balance of the transferred token)
+    ```python
+    tools.ping(bob)
+    ```
+If the network settings are correct, this should return `True`. Bob should do the same.
+
+4. Open a channel with Bob (your account must have at least the `amount` as balance of the transferred token)
 
     ```python
     tools.open_channel_with_funding(token_address, bob, amount)
     ```
 
-4. (optional) Bob can deposit to the channel. He must have some tokens in order to deposit. Alice represents your address.
+5. (optional) Bob can deposit to the channel. He must have some tokens in order to deposit. Alice represents your address.
 
     ```python
     raiden.api.deposit(token_address, alice, amount)
     ```
 
-5. Make a transfer(s). Feel free to make as many as you want and in both directions.
+6. Make a transfer(s). Feel free to make as many as you want and in both directions.
 
     Alice -> Bob
     ```python
@@ -132,25 +138,25 @@ When you're in the Raiden console to open a channel and make a transfer do the f
     raiden.api.transfer(token_address, 50, alice)
     ```
 
-6. Check the state of the channel. This will give you a nice overview of the channel, where you can see funding, balances etc.
+7. Check the state of the channel. This will give you a nice overview of the channel, where you can see funding, balances etc.
 
     ```python
     tools.channel_stats_for(token_address, bob, pretty=True)
     ```
 
-7. Once you're satisfied with the amount of transfers you've carried out, you can close the channel
+8. Once you're satisfied with the amount of transfers you've carried out, you can close the channel
 
     ```python
     raiden.api.close(token_address, bob)
     ```
 
-8. In order for the channel to pay out, it must be settled. This can be done 10 blocks after the channel has been closed. This timeout exists so that nodes can provide more up to date transfers, if a partner node tries to cheat.
+9. In order for the channel to pay out, it must be settled. This can be done 10 blocks after the channel has been closed. This timeout exists so that nodes can provide more up to date transfers, if a partner node tries to cheat.
 
     ```python
     raiden.api.settle(token_address, bob)
     ```
 
-9. You will now see that your balance of the token has changed or check that Bob's balance changed. [`[3]`](#3)
+10. You will now see that your balance of the token has changed or check that Bob's balance changed. [`[3]`](#3)
 
     ```python
     asset.balance_of(raiden.address)
