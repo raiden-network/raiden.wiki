@@ -171,7 +171,10 @@ Feel free to play around, create more transfers etc. Be advised that this versio
 At this point, there is no NAT-punching mechanism implemented. That means, that you need to [open up and forward a port](http://portforward.com/english/routers/port_forwarding/) for your raiden node manually. The forwarding should point to your `listen_address` which is your computers LAN-IP and the port 40001 per default.
 
 ##### [1]
-`external_listen_address` should point to your public IP address and the external port you forwarded. A quick way to get your public IP-address is the command: `curl http://myexternalip.com/raw`
+`external_listen_address` should point to your public IP address and the external port you forwarded. A quick way to get your public IP-address is the command: 
+```
+curl http://myexternalip.com/raw
+```
 
 ##### [2]
 If you don't know how to retrieve your private key here's one way to do it:
