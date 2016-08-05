@@ -107,7 +107,7 @@ When you're in the Raiden console to open a channel and make a transfer do the f
     ```python
     tools.ping(bob)
     ```
-If the network settings are correct, this should return `True`. Bob should do the same.
+If the network settings are correct, this should return `True`. Bob should do the same. [`[0]`](#0)
 
 4. Open a channel with Bob (your account must have at least the `amount` as balance of the transferred token)
 
