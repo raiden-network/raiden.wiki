@@ -72,7 +72,7 @@ Note: you need to have an [ethereum node](http://ethdocs.org/en/latest/ethereum-
 ```
 raiden --external_listen_address <yourExternalIP>:<yourForwardingPORT>
 ```
-[0] [1]
+[`[0]`](#0) [`[1]`](#1)
 
 Note: there will be some other parameters set per default, such as:
 - `--eth_rpc_endpoint 127.0.0.1:8545` the rpc-endpoint of your ethereum client 
@@ -80,12 +80,12 @@ Note: there will be some other parameters set per default, such as:
 - `--registry_contract_address 07d153249abe665be6ca49999952c7023abb5169` points to the deployed contract on the morden testnet
 - `--discovery_contract_adress 1376c0c3e876ed042df42320d8a554a51c8c8a87` points to the deployed contract on the morden testnet
 
-This will prompt for the private key corresponding to the account you are using on the test net. Provide it, and you are good to go [2]. 
+This will prompt for the private key corresponding to the account you are using on the test net. Provide it, and you are good to go [`[2]`](#2). 
 
 
 When you're in the Raiden console to open a channel and make a transfer do the following steps:
 
-1. Add the token you want to transfer in the payment channel [3]
+1. Add the token you want to transfer in the payment channel [`[3]`](#3)
 
     ```
     token_address = 'address of the token you want to add without leading 0x'
@@ -150,7 +150,7 @@ When you're in the Raiden console to open a channel and make a transfer do the f
     raiden.api.settle(token_address, bob)
     ```
 
-9. You will now see that your balance of the token has changed or check that Bob's balance changed. [3]
+9. You will now see that your balance of the token has changed or check that Bob's balance changed. [`[3]`](#3)
 
     ```
     asset.balance_of(raiden.address)
@@ -167,11 +167,14 @@ Albeit a pretty boring direct transfer. Raiden really gets interesting when doin
 Feel free to play around, create more transfers etc. Be advised that this version of the smart contract does not allow you to open a [channel with the same partner and asset](https://github.com/raiden-network/raiden/issues/93) after it's been closed.
 
 #### Fineprint
-[0] At this point, there is no NAT-punching mechanism implemented. That means, that you need to [open up and forward a port](http://portforward.com/english/routers/port_forwarding/) for your raiden node manually. The forwarding should point to your `listen_address` which is your computers LAN-IP and the port 40001 per default.
+##### [0]
+At this point, there is no NAT-punching mechanism implemented. That means, that you need to [open up and forward a port](http://portforward.com/english/routers/port_forwarding/) for your raiden node manually. The forwarding should point to your `listen_address` which is your computers LAN-IP and the port 40001 per default.
 
-[1] `external_listen_address` should point to your public IP address and the external port you forwarded. A quick way to get your public IP-address is the command: `curl http://myexternalip.com/raw`
+##### [1]
+`external_listen_address` should point to your public IP address and the external port you forwarded. A quick way to get your public IP-address is the command: `curl http://myexternalip.com/raw`
 
-[2] If you don't know how to retrieve your private key here's one way to do it:
+##### [2]
+If you don't know how to retrieve your private key here's one way to do it:
 ```
 $ ipython
 ...
@@ -191,7 +194,8 @@ Out[6]: '0123........abcdef'  # your privatekey, paste this on the `raiden` prom
 ```
 
 
-[3] There is the `tool` object in the `raiden` client, that helps you to mint a new token for yourself and your peers:
+##### [3]
+There is the `tool` object in the `raiden` client, that helps you to mint a new token for yourself and your peers:
     `tools.create_token?` will show you the parameters for token creation. E.g.:
 ```
 token_address = tools.create_token(initial_alloc=1000, name="mytoken", symbol="MT", decimals=2)
