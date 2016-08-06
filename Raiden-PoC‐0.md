@@ -4,7 +4,7 @@
 
 Our team has just finished the [first proof of concept version](https://github.com/raiden-network/raiden/milestone/1) which implements a working core of Raiden. It enables off-chain transfers of any [ERC-20](https://github.com/ethereum/EIPs/issues/20) based token using a network of payment channels. The opening, closing and settlement of channels take place on the Ethereum blockchain.
 
-The first transaction was sending tokens from a Raiden client in Copenhagen to one in Mumbai mediated by a node in Florianopolis. The opening, closing and settlement of channels took place on the Ethereum testnet, while the actual transfers happened off-chain. You can see the involved on-chain transactions here:
+The first transaction was sending tokens from a Raiden client in Copenhagen to one in Mumbai mediated by a node in Florianopolis. The opening, closing, and settlement of channels took place on the Ethereum testnet, while the actual transfers happened off-chain. You can see the involved on-chain transactions here:
 
 ![First raiden transaction animated](https://github.com/raiden-network/raiden/raw/master/docs/pics/raiden_tx_0.gif)
 
@@ -30,11 +30,11 @@ This PoC was the first in a series of [milestones](https://github.com/raiden-net
 
 We would like to thank [Omise](http://omise.co) and [BlockGrant X](http://www.blockchainlabs.org/) for their support so far throughout this process. [brainbot technologies](http://brainbot.com) would also like to thank its development team for their hard work to deliver this milestone.
 
-If you have any question, please join our [gitter channel](https://gitter.im/raiden-network/raiden).
+If you have any questions, please join our [gitter channel](https://gitter.im/raiden-network/raiden).
 
 ## Getting started with Raiden
 
-Even though the current milestone implements the core features of the system, it is still in its infancy, i.e. not production ready. 
+Even though the current milestone implements the core features of the system, it is still in its infancy, i.e., not production ready. 
 Nonetheless, below we describe how to setup Raiden and facilitate transfers as a starting point for curious developers.
 
 #### System dependencies
@@ -85,7 +85,7 @@ Note: there will be some other parameters set per default, such as:
 This will prompt for the private key corresponding to the account you are using on the test net. Provide it, and you are ready to go [`[2]`](#2). 
 
 #### The Raiden console
-When you're in the Raiden console to open a channel and make a transfer do the following steps:
+When you're in the Raiden console, to open a channel and make a transfer, complete the following steps:
 
 1. Add the token you want to transfer in the payment channel [`[3]`](#3)
 
@@ -99,7 +99,7 @@ When you're in the Raiden console to open a channel and make a transfer do the f
     token_address = tools.create_token(initial_alloc=1000, name="mytoken", symbol="MT", decimals=2)
     ```
 
-2. Specify the address of the node you want to interact with. This could be a second local node of your own or a fellow Ethereum enthusiast. Let's assume for the sake of simplicity that you are Alice and your channel partner is called Bob (if you're short of a partner to play around with, you can ask for peers in [our gitter channel](https://gitter.im/raiden-network/raiden)!)
+2. Specify the address of the node you want to interact with. This could be a second local node of your own or a fellow Ethereum enthusiast. Let's assume, for the sake of simplicity, that your name is Alice and your channel partner's name is Bob (if you're short of a partner to play around with, you can ask for peers in [our gitter channel](https://gitter.im/raiden-network/raiden)!)
 
     ```python
     bob = 'address of partner without leading 0x'
@@ -123,7 +123,7 @@ If the network settings are correct, this should return `True`. Bob should do th
     raiden.api.deposit(token_address, alice, amount)
     ```
 
-6. Make a transfer(s). Feel free to make as many as you want and in both directions.
+6. Make a transfer(s). Feel free to make as many as you want, and in both directions.
 
     Alice -> Bob
     ```python
@@ -170,15 +170,15 @@ If the network settings are correct, this should return `True`. Bob should do th
 
 ### Further Experiments 
 You've now performed your first Raiden transfer. Congratulations!
-Albeit a pretty boring direct transfer. Raiden really gets interesting when doing mediated transfers. This is possible with node channels in the system that forms a connected graph. An example of this could be if Alice had a channel with Bob, and Bob had a channel with Charlie. Both channels handle the same token. Alice could then create a transfer to Charlie without having an open channel to Charlie. This is possible since the transfer is mediated through Bob, which both, Alice and Charlie, have a channel with.
+Albeit a pretty boring direct transfer. Raiden really gets interesting when doing mediated transfers. This is possible with node channels in the system that form a connected graph. An example of this could be if Alice had a channel with Bob, and Bob had a channel with Charlie. Both channels handle the same token. Alice could then create a transfer to Charlie without having an open channel to Charlie. This is possible since the transfer is mediated through Bob, which both, Alice and Charlie, have a channel with.
 
-Feel free to play around, create more transfers, etc. Be advised that this version of the smart contract does not allow you to open a [channel with the same partner and asset](https://github.com/raiden-network/raiden/issues/93) after it's been closed.
+Feel free to play around, create more transfers, etc., but be advised that this version of the smart contract does not allow you to open a [channel with the same partner and asset](https://github.com/raiden-network/raiden/issues/93) after it's been closed.
 
 #### Fineprint
 ##### [0]
 At this point, there is no battle tested NAT-punching mechanism implemented. That means that you need to [open up and forward a port](http://portforward.com/english/routers/port_forwarding/) for your raiden node manually. The forwarding should point to your `listen_address` which is your computers LAN-IP and the port 40001 per default.
 
-However, there is an experimental UPnP NAT-port mapper. If you don't have access to your router, and you are lucky, you can use these steps to request a NAT port mapping via UPnP and update the `discovery` manually, once you are in the Raiden console:
+However, there is an experimental UPnP NAT-port mapper. If you don't have access to your router, and you're lucky, you can use these steps to request a NAT port mapping via UPnP and update the `discovery` manually, once you are in the Raiden console:
 
 ```python
 # install requirement
