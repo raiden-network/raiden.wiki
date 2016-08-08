@@ -28,7 +28,7 @@ The first transaction was sending tokens from a Raiden client in Copenhagen to o
 
 This PoC was the first in a series of [milestones](https://github.com/raiden-network/raiden/milestones) leading to a beta version scheduled for Q4/2016.
 
-We would like to thank [Omise](http://omise.co), our partners in the Asia-Pacific region, for their support in enabling the development of Raiden at its earliest stage. We would also like to thank [Wanxiang Blockchain Lab](http://www.blockchainlabs.org/) for their generous grant which further aided the process. [brainbot technologies](http://brainbot.com) would also like to thank its development team for their hard work to deliver this milestone.
+We would like to thank [Omise](http://omise.co), our partners in the Asia-Pacific region, for their support in enabling the development of Raiden at its earliest stage. We would also like to thank [Wanxiang Blockchain Labs](http://www.blockchainlabs.org/) for their generous grant which further aided the process. [brainbot technologies](http://brainbot.com) would also like to thank its development team for their hard work to deliver this milestone.
 
 If you have any questions, please join our [gitter channel](https://gitter.im/raiden-network/raiden).
 
