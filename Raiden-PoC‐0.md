@@ -4,27 +4,27 @@
 
 Our team has just finished the [first proof of concept version](https://github.com/raiden-network/raiden/milestone/1) which implements a working core of Raiden. It enables off-chain transfers of any [ERC-20](https://github.com/ethereum/EIPs/issues/20) based token using a network of payment channels. The opening, closing and settlement of channels take place on the Ethereum blockchain.
 
-The first transaction was sending tokens from a Raiden client in Copenhagen to one in Mumbai mediated by a node in Florianopolis. The opening, closing, and settlement of channels took place on the Ethereum testnet, while the actual transfers happened off-chain. You can see the involved on-chain transactions here:
+The first transaction was sending tokens from a Raiden client in Copenhagen to one in Mumbai mediated by a node in Florianópolis. The opening, closing, and settlement of channels took place on the Ethereum testnet, while the actual transfers happened off-chain. You can see the involved on-chain transactions here:
 
 ![First raiden transaction animated](https://github.com/raiden-network/raiden/raw/master/docs/pics/raiden_tx_0.gif)
 
 - [Transaction creating the token](http://testnet.etherscan.io/tx/0x89075620b034f21b0ce4431e143093fae217627f06055912707066aaccff7b0b)
 
-- [Transaction opening and funding channel between the Copenhagen and Florianopolis nodes](http://testnet.etherscan.io/tx/0x72be1a1f903a0a31c0ab9841ff31ab0330c44681fde06548095d53446eaaa505)
+- [Transaction opening and funding channel between the Copenhagen and Florianópolis nodes](http://testnet.etherscan.io/tx/0x72be1a1f903a0a31c0ab9841ff31ab0330c44681fde06548095d53446eaaa505)
 
-- [Transaction opening and funding channel between the Florianopolis and Mumbai nodes](http://testnet.etherscan.io/tx/0x57887f4fc77b482d07d8f8c6cf0d82a9de39a1a5bd349a8a62de6552ae56b710)
+- [Transaction opening and funding channel between the Florianópolis and Mumbai nodes](http://testnet.etherscan.io/tx/0x57887f4fc77b482d07d8f8c6cf0d82a9de39a1a5bd349a8a62de6552ae56b710)
 
-- [Transaction from Florianopolis depositing to Copenhagen channel](http://testnet.etherscan.io/tx/0x3c30cb06c054242126ab29cf64e98f5ba26873ec2f1cf71d15239692b2a720e1)
+- [Transaction from Florianópolis depositing to Copenhagen channel](http://testnet.etherscan.io/tx/0x3c30cb06c054242126ab29cf64e98f5ba26873ec2f1cf71d15239692b2a720e1)
 
-- [Transaction from Florianopolis depositing to Mumbai channel](http://testnet.etherscan.io/tx/0x69854018691eb4431dc7b98ad42a343b950ef94d48de1b6be521595cfa791cbb)
+- [Transaction from Florianópolis depositing to Mumbai channel](http://testnet.etherscan.io/tx/0x69854018691eb4431dc7b98ad42a343b950ef94d48de1b6be521595cfa791cbb)
 
-- [Transaction closing the Copenhagen <--> Florianapolis channel after mediated transfers were made](http://testnet.etherscan.io/tx/0x7831fd9fff1f471816b044253d6f40d38ba84cb5404388d681d90ff66b312129)
+- [Transaction closing the Copenhagen <--> Florianópolis channel after mediated transfers were made](http://testnet.etherscan.io/tx/0x7831fd9fff1f471816b044253d6f40d38ba84cb5404388d681d90ff66b312129)
 
-- [Transaction closing the Mumbai <--> Florianapolis channel after mediated transfers were made](http://testnet.etherscan.io/tx/0xad08fe2c47e0152332a093ac2cacbf355a75651a5b769a3cb4c94e778e341205)
+- [Transaction closing the Mumbai <--> Florianópolis channel after mediated transfers were made](http://testnet.etherscan.io/tx/0xad08fe2c47e0152332a093ac2cacbf355a75651a5b769a3cb4c94e778e341205)
 
-- [Transaction settling the balances of the Copenhagen <--> Florianopolis channel and paying out the tokens representing the mediated transfers](http://testnet.etherscan.io/tx/0x2dee7855eaeb86ad84a5e492a4bb2b3ae69f0f0d8aed0f3075003bb7c8e1de28)
+- [Transaction settling the balances of the Copenhagen <--> Florianópolis channel and paying out the tokens representing the mediated transfers](http://testnet.etherscan.io/tx/0x2dee7855eaeb86ad84a5e492a4bb2b3ae69f0f0d8aed0f3075003bb7c8e1de28)
 
-- [Transaction settling the balances of the Mumbai <--> Florianopolis channel and paying out the tokens representing the mediated transfers](http://testnet.etherscan.io/tx/0xffe76214ca636bf0df65f092e30e841e2cdab271359d627ba47439e51b21c332)
+- [Transaction settling the balances of the Mumbai <--> Florianópolis channel and paying out the tokens representing the mediated transfers](http://testnet.etherscan.io/tx/0xffe76214ca636bf0df65f092e30e841e2cdab271359d627ba47439e51b21c332)
 
 This PoC was the first in a series of [milestones](https://github.com/raiden-network/raiden/milestones) leading to a beta version scheduled for Q4/2016.
 
