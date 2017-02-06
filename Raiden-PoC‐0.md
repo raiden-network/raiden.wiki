@@ -61,7 +61,7 @@ As always it's advised to create a new `virtualenv` to run Raiden in.
 Install the requirements:
 
 ```
-python setup.py develop
+pip install -e .
 ```
 
 From here tests can be found in `raiden/tests/`.
