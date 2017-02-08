@@ -72,15 +72,15 @@ After you have cloned Raiden you can start it with the following command:
 Note: you need to have an [ethereum node](http://ethdocs.org/en/latest/ethereum-clients/) running on the ["Morden" testnet](https://github.com/ethereum/wiki/wiki/Morden) with `rpc` enabled.
 
 ```
-raiden --external_listen_address <yourExternalIP>:<yourForwardingPORT>
+raiden --external-listen-address <yourExternalIP>:<yourForwardingPORT>
 ```
 [`[0]`](#0) [`[1]`](#1)
 
 Note: there will be some other parameters set per default, such as:
-- `--eth_rpc_endpoint 127.0.0.1:8545` the rpc-endpoint of your ethereum client 
-- `--listen_address 0.0.0.0:40001` the local listen address for your raiden node
-- `--registry_contract_address 07d153249abe665be6ca49999952c7023abb5169` points to the deployed contract on the morden testnet
-- `--discovery_contract_adress 1376c0c3e876ed042df42320d8a554a51c8c8a87` points to the deployed contract on the morden testnet
+- `--eth-rpc-endpoint 127.0.0.1:8545` the rpc-endpoint of your ethereum client 
+- `--listen-address 0.0.0.0:40001` the local listen address for your raiden node
+- `--registry-contract-address 07d153249abe665be6ca49999952c7023abb5169` points to the deployed contract on the morden testnet
+- `--discovery-contract-adress 1376c0c3e876ed042df42320d8a554a51c8c8a87` points to the deployed contract on the morden testnet
 
 This will prompt for the private key corresponding to the account you are using on the test net. Provide it, and you are ready to go [`[2]`](#2). 
 
@@ -184,7 +184,7 @@ However, there is an experimental UPnP NAT-port mapper. If you don't have access
 # install requirement
 %sx pip install miniupnpc
 from raiden.network import nat
-external_ip, external_port = nat.open_port(40001)  # the portnumber from `--listen_address`
+external_ip, external_port = nat.open_port(40001)  # the portnumber from `--listen-address`
 # if this doesn't throw an error:
 print external_ip, external_port  # see if this looks reasonable
 # now update the discovery contract:
@@ -194,7 +194,7 @@ discovery.register(raiden.address.encode('hex'), external_ip, external_port)
 Now ask your peer to `tools.ping(<your raiden address>)`.
 
 ##### [1]
-`external_listen_address` should point to your public IP address and the external port you forwarded. A quick way to get your public IP-address is the command: 
+`external-listen-address` should point to your public IP address and the external port you forwarded. A quick way to get your public IP-address is the command: 
 ```
 curl http://myexternalip.com/raw
 ```
