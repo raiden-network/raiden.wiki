@@ -20,19 +20,5 @@ Ideally one would only have one deposit which can be used to pay many not previo
 
 If all users open a small number of payment-channels than a network of payment channels emerges where a path between any two participants can be found. Say Alice wants to pay Charlie but has no payment channel with Charlie. She then can still pay Charlie if both have a payment channel with Bob, who would mediate the transfer. Cryptographic techniques are used to guarantee, that Bob could not cheat. 
 
-### What are uses cases for Raiden?
-
-### What are exchange-transfers?
-...
-
-### What are conditional-transfers (aka smart-transfers)?
-...
-
-### When will it be available to developers?
-We are aiming for a populated test network in Q3/2016.
-
-### When will it be production ready?
-We are aiming for Q4/2016.
-
 ### How to get in touch? 
 Join our gitter channel https://gitter.im/raiden-network/raiden
