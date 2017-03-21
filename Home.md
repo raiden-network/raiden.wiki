@@ -1,4 +1,4 @@
-##Raiden Wiki
+## Raiden Wiki
 
 Welcome to the Raiden Wiki.
 Here you will soon find additional information and documentation for the Raiden client.
