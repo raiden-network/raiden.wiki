@@ -1,7 +1,7 @@
 ## Requirements
 * A relatively new computer < 5 years old
 * The computer must be connected to the Internet
-* The computer must have Linux or Mac OSX as an operating system
+* The computer must have Linux as an operating system
 * A geth node installed and synced
 * An ethereum account with funds available
 
@@ -9,7 +9,7 @@
 * A user must be able to access the Raiden website.
 * On the Raiden website the user must be able to navigate to the `Download` section.
 * Under the download section the user must be able to select which Raiden client to download or installation instructions
-* It must be possible to download clients for Linux and read Mac OSX install instructions
+* It must be possible to download clients for Linux and read install instructions
 * The website must contain a simple installation guide
 * When the download is done, the user must be able to install the Raiden client with one click/command
 
