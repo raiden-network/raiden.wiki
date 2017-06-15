@@ -4,14 +4,14 @@ https://truffle.readthedocs.io/en/develop/
 
     $ truffle init
 
-contracts/ - directory where Truffle expects to find solidity contracts.
-migrations/ - directory to place scriptable deployment files.
-test/ - location of test files for testing your application and contracts.
-truffle.js - your main Truffle configuration file.
+`contracts/` - directory where Truffle expects to find solidity contracts.  
+`migrations/` - directory to place scriptable deployment files.  
+`test/` - location of test files for testing your application and contracts.  
+`truffle.js` - your main Truffle configuration file.  
 
 ## Settings
 
-migrations/2_deploy_contracts.js
+`migrations/2_deploy_contracts.js`
 
     var ChannelManagerLibrary = artifacts.require("./ChannelManagerLibrary.sol");
     var NettingChannelLibrary = artifacts.require("./NettingChannelLibrary.sol");
@@ -32,7 +32,7 @@ migrations/2_deploy_contracts.js
         deployer.deploy(EndpointRegistry);
 
 
-truffle.js
+`truffle.js`
 
     module.exports = {
       networks: {
