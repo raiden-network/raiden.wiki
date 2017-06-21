@@ -34,6 +34,8 @@ If you have any questions, please join our [gitter channel](https://gitter.im/ra
 
 ## Getting started with Raiden
 
+**06/2017: Please note that this is outdated. Newer instructions are to be expected with the upcoming Developer Preview release.**
+
 Even though the current milestone implements the core features of the system, it is still in its infancy, i.e., not production ready. 
 Nonetheless, below we describe how to setup Raiden and facilitate transfers as a starting point for curious developers.
 
