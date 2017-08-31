@@ -1,5 +1,7 @@
 # First Raiden Transaction
 
+## 31-09-2017: THIS IS VERY OUTDATED. Please see the [documentation](http://raiden-network.readthedocs.io/en/stable/index.html) for latest release notes.
+
 [Raiden](http://raiden.network) is a payment channel implementation which provides scalable, low latency, and cheap token transfers for Ethereum.
 
 Our team has just finished the [first proof of concept version](https://github.com/raiden-network/raiden/milestone/1) which implements a working core of Raiden. It enables off-chain transfers of any [ERC-20](https://github.com/ethereum/EIPs/issues/20) based token using a network of payment channels. The opening, closing and settlement of channels take place on the Ethereum blockchain.
